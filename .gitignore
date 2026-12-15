@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.local
+
+# Local configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+/.aws/
+
+# Personal workout data exported by Kondi
+kondi-backup-*.json
+kondi-sets-*.csv
